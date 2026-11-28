@@ -1,10 +1,10 @@
-Wildest sneaker price moves this week (US resale):
+Biggest sneaker price moves today (US resale):
 
-▲ Hoka One One Clifton 9 Gore-Tex Black Black  $262  +53.2%
-▲ ASICS GT-2160 Kith Marvel Villains Green Goblin Opened Box  $478  +48.4%
-▲ New Balance 740 Woodland Wakame  $265  +42.5%
-▲ Nike Kobe Aston Martin Pack V/Hyperdunk  $2,349  +38.3%
-▲ New Balance 740 White Red Black  $171  +33.6%
+▼ Jordan 1 TedX PDX Perfect  $999  −50.0%
+▼ Jordan 3 Retro Infrared 23  $203  −35.4%
+▲ ASICS GT-2160 White Graphite Grey  $105  +20.7%
+▼ Nike SB Dunk Low Ducks of a Feather Oregon Ducks The Zoo  $431  −19.1%
+▲ Salomon XT-4 Stormy Weather  $358  +15.9%
 
 Full charts and price history: https://itsbarbaz.github.io/sneaker-radar
 Estimates only, not financial advice.
