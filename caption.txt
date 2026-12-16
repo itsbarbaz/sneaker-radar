@@ -1,10 +1,10 @@
 Biggest sneaker price moves today (US resale):
 
-▲ Salomon XT-4 White Lunar Rock Night Sky  $447  +31.1%
-▲ adidas Campus 00s Bark  $125  +28.9%
-▲ On Running Cloudtilt Moon Zendaya White Frost  $256  +24.9%
-▲ Nike P-6000 Metallic Silver Summit White-Wolf Grey  $155  +22.0%
-▲ Saucony ProGrid Omni 9 White Pine Green  $204  +21.4%
+▼ Jordan 3 Retro Powder Blue  $159  −20.5%
+▲ New Balance 550 Cream Black  $196  +17.4%
+▲ Salomon XT-Whisper Walnut Bitter Chocolate Vanilla  $357  +13.3%
+▲ Nike Air Max 90 Chicago Bears  $369  +12.5%
+▼ New Balance 1000 Sea Salt Grey  $153  −11.6%
 
 Full charts and price history: https://itsbarbaz.github.io/sneaker-radar
 Estimates only, not financial advice.
